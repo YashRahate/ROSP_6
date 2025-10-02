@@ -1,0 +1,5 @@
+
+- **LICENSE** → choose a license (e.g., MIT).  
+[MIT License template](https://choosealicense.com/licenses/mit/)  
+
+- **.gitignore** → ignore unnecessary files. Example for Python:
